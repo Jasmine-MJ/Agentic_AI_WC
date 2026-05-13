@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e5e8ed;
+}
+
+.app-root {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #1f2937;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.sidebar-item {
+  padding: 8px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.sidebar-item:hover {
+  background: #374151;
+}
+
+.sidebar-item.active {
+  background: #2563eb;
+}
+
+/* Chat Panel */
+.chat-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.chat-header {
+  padding: 14px 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.chat-subtitle {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.msg-row {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.msg-row.user {
+  justify-content: flex-end;
+}
+
+.msg-bubble {
+  max-width: 65%;
+  padding: 10px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  background: #f1f5f9;
+}
+
+.msg-row.user .msg-bubble {
+  background: #2563eb;
+  color: white;
+}
+
+.chat-input {
+  display: flex;
+  padding: 12px;
+  gap: 8px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.chat-input textarea {
+  flex: 1;
+  resize: none;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.chat-input button {
+  padding: 0 18px;
+  border: none;
+  border-radius: 4px;
+  background: #2563eb;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chat-input button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.history-panel {
+  width: 220px;
+  background: #fafafa;
+  border-left: 1px solid #e5e7eb;
+  padding: 12px;
+}
+
+.history-title {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.history-item {
+  padding: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.history-item:hover {
+  background: #e5e7eb;
+}
+
+.history-item.active {
+  background: #dde7ff;
+  font-weight: bold;
+}

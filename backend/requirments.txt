@@ -1,0 +1,7 @@
+agent-framework-core
+agent-framework-openai
+openpyxl
+python-dotenv
+httpx
+fastapi
+uvicorn
